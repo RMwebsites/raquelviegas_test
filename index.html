@@ -84,7 +84,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 footer{border-top:1px solid var(--hairline);padding:28px 0 36px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .callbar{display:none}
-.tx{transition:opacity .25s var(--ease)}.swap .tx{opacity:0}
+.swap .tx{opacity:0!important;transition:opacity .2s var(--ease)}.tx{transition:opacity .2s var(--ease)}[data-intro].tx,[data-intro] .tx{transition:none}
 @media (max-width:1024px){.hero .in,.agrid,.wgrid{grid-template-columns:1fr}.hero .cta{align-items:flex-start}.cards{grid-template-columns:1fr 1fr}}
 @media (max-width:680px){.nav .btn{display:none}.brand small{display:none}.cards,.steps{grid-template-columns:1fr}.step:nth-child(n){min-height:0}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;height:56px;border-radius:14px;background:var(--primary);color:#fff;align-items:center;justify-content:center;font-weight:700}footer{padding-bottom:96px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
@@ -106,6 +106,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .step{color:var(--ink)}.step:nth-child(3) h3{color:#160A04}
 .hero .bg::before{right:-18vw;bottom:-34vw;width:min(58vw,780px)}.hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:.08em;text-underline-offset:.12em}
 .hero .bg::after{display:none}
+.hero .btn-primary{background:#fff;color:var(--primary)}.hero .btn-primary:hover{background:#EEF0FA}.hero .btn-white{background:var(--primary);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
 </style>
 </head>
 <body>
@@ -198,7 +199,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <a class="callbar tx" href="tel:+351927963916" data-i18n="call">Ligar</a>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="motion.js"></script>
+<script src="motion.js?v=5"></script>
 <script>
 const T = {
  es:{role:"Psicóloga Clínica",call:"Llamar",eyebrow:"Psicóloga Clínica · Lisboa",h1a:"Dé el primer paso…",h1b:"que yo estaré con usted para dar <em>los siguientes.</em>",sub:"Psicología clínica y psicoterapia de orientación psicoanalítica, en Lisboa, en Seixal y online.",book:"Reservar primera consulta",email:"Enviar email",svcEy:"Psicología clínica",svcH:"Consultas",c1t:"Psicología clínica",c1d:"Consultas para adultos, con escucha atenta y sin juicios.",c2t:"Psicoterapia psicoanalítica",c2d:"Acompañamiento orientado a la comprensión de la historia y del mundo interno de cada persona.",c3t:"Consultas en 3 idiomas",c3d:"Sesiones en portugués, español e inglés.",c4t:"Consultas online",c4d:"Sesiones por videollamada, para quien no puede desplazarse a la consulta.",stEy:"Proceso",stH:"Cómo funciona",s1t:"Contacto",s1d:"Llame o envíe un email para concertar la primera consulta.",s2t:"Primera consulta",s2d:"Un momento para conocer su petición y aclarar dudas.",s3t:"Acompañamiento",s3d:"Definimos juntos el formato y la frecuencia de las sesiones.",abEy:"Sobre mí",quote:"Dé el primer paso. Yo estaré con usted para dar los siguientes.",ab1:"Soy psicóloga clínica, con máster por el ISPA (2009), y psicoterapeuta psicoanalítica en formación.",ab2:"Soy miembro de la Sociedad Portuguesa de Psicología Clínica y doy consultas en portugués, español e inglés.",cp:"Número de colegiada de la Orden de los Psicólogos Portugueses: [XXXXX]",whEy:"Dónde",whH:"Lisboa, Seixal y online.",alsoT:"También en Seixal y online",alsoD:"La dirección de Seixal se indica al reservar.",legal:"Este sitio es informativo y no sustituye una consulta. Prototipo."},
