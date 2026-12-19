@@ -26,3 +26,11 @@ White canvas, one accent, rounded cards with the single soft shadow, pill segmen
 - Scroll: fade + 28px rise once; groups cascade at 90ms; gentle parallax ≤ 8%; scroll-lit words where marked.
 - Hover: image zoom ≤ 1.05, ≤ 4px lift, underline draws.
 - No bounce, no spin, no scroll-jacking. Fully disabled under `prefers-reduced-motion` (add `?motion` to the URL to preview anyway). The page is complete if GSAP fails to load.
+
+
+## v3 (dez 2026) — current
+- **Palette:** Ultramarine #1E2A78 · sunset orange #FF6B2C · white (CSS rising sun, no pastel photo). No beige, cream or pastel backgrounds.
+- **Typography:** Gloock + Figtree.
+- **Slogan policy:** only the client's own words from Instagram. Real bio line verbatim: "Dê o primeiro passo… que eu estarei consigo para dar os seguintes." (ES/EN translated).
+- Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
+- Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).

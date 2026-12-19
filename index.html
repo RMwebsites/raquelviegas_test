@@ -11,11 +11,11 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2333709F'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='28' text-anchor='middle' fill='white'%3ERV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
 <style>
 :root{--primary:#33709F;--primary-active:#285A80;--sun:#E58A4E;--sun-soft:#FCEBDD;--sky:#EEF5FB;--ink:#1F2D3A;--body:#3F4C59;--muted:#5B6875;--hairline:#E2E8EE;--canvas:#fff;
---serif:"Lora",Georgia,serif;--sans:"Mulish",system-ui,sans-serif;--shadow:rgba(0,0,0,.02) 0 0 0 1px,rgba(0,0,0,.04) 0 2px 6px,rgba(0,0,0,.08) 0 6px 14px;--ease:cubic-bezier(.22,.8,.24,1);--max:1240px;--g:clamp(20px,4vw,56px)}
+--serif:"Gloock",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;--shadow:rgba(0,0,0,.02) 0 0 0 1px,rgba(0,0,0,.04) 0 2px 6px,rgba(0,0,0,.08) 0 6px 14px;--ease:cubic-bezier(.22,.8,.24,1);--max:1240px;--g:clamp(20px,4vw,56px)}
 *{box-sizing:border-box;margin:0;padding:0}body{font:400 17px/1.65 var(--sans);color:var(--ink);background:var(--canvas);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
@@ -88,6 +88,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:1024px){.hero .in,.agrid,.wgrid{grid-template-columns:1fr}.hero .cta{align-items:flex-start}.cards{grid-template-columns:1fr 1fr}}
 @media (max-width:680px){.nav .btn{display:none}.brand small{display:none}.cards,.steps{grid-template-columns:1fr}.step:nth-child(n){min-height:0}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;height:56px;border-radius:14px;background:var(--primary);color:#fff;align-items:center;justify-content:center;font-weight:700}footer{padding-bottom:96px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
+
+/* ===== v3: ultramarine + sunset orange, Gloock + Figtree ===== */
+:root{--primary:#1E2A78;--primary-active:#141D57;--sun:#FF6B2C;--sun-soft:#FFE1D2;--sky:#F1F3FB;--ink:#0E1338;--body:#2C3157;--muted:#5A5F80;--hairline:#E2E4F0}
+.hero{background:var(--primary)}.hero .bg img{display:none}.hero::after{display:none}
+.hero .bg::before{content:"";position:absolute;right:-8vw;bottom:-22vw;width:min(62vw,820px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#FF8A4C,#FF6B2C 55%,#E2501A);animation:rise 2.4s cubic-bezier(.22,.8,.24,1) both}
+.hero .bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(30,42,120,0),rgba(30,42,120,.85))}
+@keyframes rise{from{transform:translateY(18%)}to{transform:none}}
+.hero h1{color:#fff;font-size:clamp(42px,5.4vw,88px)}.hero h1 em{color:var(--sun);font-style:normal}.hero p{color:#C9CEF0}.hero .eyebrow{color:#FFB08A}
+.langs span{background:rgba(255,255,255,.12);color:#fff}.hero .btn-primary{background:var(--sun);color:#160A04}.hero .btn-primary:hover{background:#FF8A4C}.hero .btn-white{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.btn-primary{background:var(--primary)}
+.card{box-shadow:none;border:1.5px solid var(--hairline)}.card .ic{background:var(--primary);color:#fff}.card:nth-child(3) .ic{background:var(--sun);color:#160A04}
+.stairs{background:var(--primary);color:#fff}.stairs h2{color:#fff}.stairs .eyebrow{color:#FFB08A}.step{box-shadow:none}.step:nth-child(3){background:var(--sun)}.step:nth-child(3) p{color:#3A1505}.step:nth-child(3) .n{background:#160A04}
+.info{box-shadow:none;border:1.5px solid var(--hairline)}.info .row .ic{background:var(--primary);color:#fff}
+.lang{background:#EEF0FA}.lang button[aria-pressed="true"]{color:var(--primary)}
+@media (prefers-reduced-motion:reduce){html:not(.force-motion) .hero .bg::before{animation:none}}
+.step{color:var(--ink)}.step:nth-child(3) h3{color:#160A04}
+.hero .bg::before{right:-18vw;bottom:-34vw;width:min(58vw,780px)}.hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:.08em;text-underline-offset:.12em}
+.hero .bg::after{display:none}
 </style>
 </head>
 <body>
@@ -108,8 +126,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div>
       <div class="eyebrow tx" data-intro data-i18n="eyebrow">Psicóloga Clínica · Lisboa</div>
       <h1 data-intro-lines class="tx" style="margin-top:18px">
-        <span class="ln"><span data-i18n="h1a">Dê o primeiro passo.</span></span>
-        <span class="ln"><span data-i18n-html="h1b">Os seguintes damos <em>juntos</em>.</span></span>
+        <span class="ln"><span data-i18n="h1a">Dê o primeiro passo…</span></span>
+        <span class="ln"><span data-i18n-html="h1b">que eu estarei consigo para dar <em>os seguintes.</em></span></span>
       </h1>
       <p class="tx" data-intro data-i18n="sub">Psicologia clínica e psicoterapia de orientação psicanalítica, em Lisboa, no Seixal e online.</p>
       <div class="langs" data-intro><span>Português</span><span>Español</span><span>English</span></div>
@@ -123,8 +141,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="svc">
   <div class="wrap">
-    <div class="eyebrow reveal tx" data-i18n="svcEy">Consultas</div>
-    <h2 class="reveal tx" data-i18n="svcH">Um espaço de escuta para pensar sobre si, ao seu ritmo.</h2>
+    <div class="eyebrow reveal tx" data-i18n="svcEy">Psicologia clínica</div>
+    <h2 class="reveal tx" data-i18n="svcH">Consultas</h2>
     <div class="cards" data-stagger>
       <article class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><h3 class="tx" data-i18n="c1t">Psicologia clínica</h3><p class="tx" data-i18n="c1d">Consultas para adultos, com escuta atenta e sem julgamentos.</p></article>
       <article class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3a7 7 0 0 0-7 7c0 2.5 1.3 4.3 3 5.5V19h8v-3.5c1.7-1.2 3-3 3-5.5a7 7 0 0 0-7-7z"/><path d="M10 22h4"/></svg></span><h3 class="tx" data-i18n="c2t">Psicoterapia psicanalítica</h3><p class="tx" data-i18n="c2d">Acompanhamento orientado para a compreensão da história e do mundo interno de cada pessoa.</p></article>
@@ -136,8 +154,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="stairs">
   <div class="wrap">
-    <div class="eyebrow reveal tx" data-i18n="stEy">Como funciona</div>
-    <h2 class="reveal tx" data-i18n="stH">Um passo de cada vez.</h2>
+    <div class="eyebrow reveal tx" data-i18n="stEy">Processo</div>
+    <h2 class="reveal tx" data-i18n="stH">Como funciona</h2>
     <div class="steps" data-stagger>
       <div class="step"><span class="n">1</span><h3 class="tx" data-i18n="s1t">Contacto</h3><p class="tx" data-i18n="s1d">Ligue ou envie um email para combinar a primeira consulta.</p></div>
       <div class="step"><span class="n">2</span><h3 class="tx" data-i18n="s2t">Primeira consulta</h3><p class="tx" data-i18n="s2d">Um momento para conhecer o seu pedido e esclarecer dúvidas.</p></div>
@@ -151,7 +169,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div>
       <div class="eyebrow reveal tx" data-i18n="abEy">Sobre mim</div>
       <h2 class="reveal">Raquel Viegas</h2>
-      <p class="quote reveal tx" data-i18n="quote">Dê o primeiro passo. Eu estarei consigo para dar os seguintes.</p>
+      
       <p class="t reveal tx" data-i18n="ab1">Sou psicóloga clínica, com mestrado pelo ISPA (2009), e psicoterapeuta psicanalítica em formação.</p>
       <p class="t reveal tx" data-i18n="ab2">Sou membro da Sociedade Portuguesa de Psicologia Clínica e dou consultas em português, espanhol e inglês.</p>
       <p class="cp reveal tx" data-i18n="cp">Cédula profissional da Ordem dos Psicólogos Portugueses n.º [XXXXX]</p>
@@ -183,8 +201,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script src="motion.js"></script>
 <script>
 const T = {
- es:{role:"Psicóloga Clínica",call:"Llamar",eyebrow:"Psicóloga Clínica · Lisboa",h1a:"Dé el primer paso.",h1b:"Los siguientes los damos <em>juntos</em>.",sub:"Psicología clínica y psicoterapia de orientación psicoanalítica, en Lisboa, en Seixal y online.",book:"Reservar primera consulta",email:"Enviar email",svcEy:"Consultas",svcH:"Un espacio de escucha para pensar sobre usted, a su ritmo.",c1t:"Psicología clínica",c1d:"Consultas para adultos, con escucha atenta y sin juicios.",c2t:"Psicoterapia psicoanalítica",c2d:"Acompañamiento orientado a la comprensión de la historia y del mundo interno de cada persona.",c3t:"Consultas en 3 idiomas",c3d:"Sesiones en portugués, español e inglés.",c4t:"Consultas online",c4d:"Sesiones por videollamada, para quien no puede desplazarse a la consulta.",stEy:"Cómo funciona",stH:"Un paso cada vez.",s1t:"Contacto",s1d:"Llame o envíe un email para concertar la primera consulta.",s2t:"Primera consulta",s2d:"Un momento para conocer su petición y aclarar dudas.",s3t:"Acompañamiento",s3d:"Definimos juntos el formato y la frecuencia de las sesiones.",abEy:"Sobre mí",quote:"Dé el primer paso. Yo estaré con usted para dar los siguientes.",ab1:"Soy psicóloga clínica, con máster por el ISPA (2009), y psicoterapeuta psicoanalítica en formación.",ab2:"Soy miembro de la Sociedad Portuguesa de Psicología Clínica y doy consultas en portugués, español e inglés.",cp:"Número de colegiada de la Orden de los Psicólogos Portugueses: [XXXXX]",whEy:"Dónde",whH:"Lisboa, Seixal y online.",alsoT:"También en Seixal y online",alsoD:"La dirección de Seixal se indica al reservar.",legal:"Este sitio es informativo y no sustituye una consulta. Prototipo."},
- en:{role:"Clinical Psychologist",call:"Call",eyebrow:"Clinical Psychologist · Lisbon",h1a:"Take the first step.",h1b:"We'll take the next ones <em>together</em>.",sub:"Clinical psychology and psychoanalytic psychotherapy in Lisbon, Seixal and online.",book:"Book a first session",email:"Send an email",svcEy:"Sessions",svcH:"A space to listen and to think about yourself, at your own pace.",c1t:"Clinical psychology",c1d:"Sessions for adults, with attentive, non-judgemental listening.",c2t:"Psychoanalytic psychotherapy",c2d:"Support focused on understanding each person's story and inner world.",c3t:"Sessions in 3 languages",c3d:"Sessions in Portuguese, Spanish and English.",c4t:"Online sessions",c4d:"Video sessions for those who can't come to the practice.",stEy:"How it works",stH:"One step at a time.",s1t:"Get in touch",s1d:"Call or send an email to arrange your first session.",s2t:"First session",s2d:"A moment to understand what brings you and answer your questions.",s3t:"Ongoing sessions",s3d:"Together we agree on the format and frequency of sessions.",abEy:"About me",quote:"Take the first step. I'll be with you for the next ones.",ab1:"I'm a clinical psychologist with a master's degree from ISPA (2009), and a psychoanalytic psychotherapist in training.",ab2:"I'm a member of the Portuguese Society of Clinical Psychology and I see clients in Portuguese, Spanish and English.",cp:"Portuguese Order of Psychologists licence no. [XXXXX]",whEy:"Where",whH:"Lisbon, Seixal and online.",alsoT:"Also in Seixal and online",alsoD:"The Seixal address is shared when you book.",legal:"This site is for information only and does not replace a consultation. Prototype."}
+ es:{role:"Psicóloga Clínica",call:"Llamar",eyebrow:"Psicóloga Clínica · Lisboa",h1a:"Dé el primer paso…",h1b:"que yo estaré con usted para dar <em>los siguientes.</em>",sub:"Psicología clínica y psicoterapia de orientación psicoanalítica, en Lisboa, en Seixal y online.",book:"Reservar primera consulta",email:"Enviar email",svcEy:"Psicología clínica",svcH:"Consultas",c1t:"Psicología clínica",c1d:"Consultas para adultos, con escucha atenta y sin juicios.",c2t:"Psicoterapia psicoanalítica",c2d:"Acompañamiento orientado a la comprensión de la historia y del mundo interno de cada persona.",c3t:"Consultas en 3 idiomas",c3d:"Sesiones en portugués, español e inglés.",c4t:"Consultas online",c4d:"Sesiones por videollamada, para quien no puede desplazarse a la consulta.",stEy:"Proceso",stH:"Cómo funciona",s1t:"Contacto",s1d:"Llame o envíe un email para concertar la primera consulta.",s2t:"Primera consulta",s2d:"Un momento para conocer su petición y aclarar dudas.",s3t:"Acompañamiento",s3d:"Definimos juntos el formato y la frecuencia de las sesiones.",abEy:"Sobre mí",quote:"Dé el primer paso. Yo estaré con usted para dar los siguientes.",ab1:"Soy psicóloga clínica, con máster por el ISPA (2009), y psicoterapeuta psicoanalítica en formación.",ab2:"Soy miembro de la Sociedad Portuguesa de Psicología Clínica y doy consultas en portugués, español e inglés.",cp:"Número de colegiada de la Orden de los Psicólogos Portugueses: [XXXXX]",whEy:"Dónde",whH:"Lisboa, Seixal y online.",alsoT:"También en Seixal y online",alsoD:"La dirección de Seixal se indica al reservar.",legal:"Este sitio es informativo y no sustituye una consulta. Prototipo."},
+ en:{role:"Clinical Psychologist",call:"Call",eyebrow:"Clinical Psychologist · Lisbon",h1a:"Take the first step…",h1b:"and I'll be with you for <em>the next ones.</em>",sub:"Clinical psychology and psychoanalytic psychotherapy in Lisbon, Seixal and online.",book:"Book a first session",email:"Send an email",svcEy:"Clinical psychology",svcH:"Sessions",c1t:"Clinical psychology",c1d:"Sessions for adults, with attentive, non-judgemental listening.",c2t:"Psychoanalytic psychotherapy",c2d:"Support focused on understanding each person's story and inner world.",c3t:"Sessions in 3 languages",c3d:"Sessions in Portuguese, Spanish and English.",c4t:"Online sessions",c4d:"Video sessions for those who can't come to the practice.",stEy:"Process",stH:"How it works",s1t:"Get in touch",s1d:"Call or send an email to arrange your first session.",s2t:"First session",s2d:"A moment to understand what brings you and answer your questions.",s3t:"Ongoing sessions",s3d:"Together we agree on the format and frequency of sessions.",abEy:"About me",quote:"Take the first step. I'll be with you for the next ones.",ab1:"I'm a clinical psychologist with a master's degree from ISPA (2009), and a psychoanalytic psychotherapist in training.",ab2:"I'm a member of the Portuguese Society of Clinical Psychology and I see clients in Portuguese, Spanish and English.",cp:"Portuguese Order of Psychologists licence no. [XXXXX]",whEy:"Where",whH:"Lisbon, Seixal and online.",alsoT:"Also in Seixal and online",alsoD:"The Seixal address is shared when you book.",legal:"This site is for information only and does not replace a consultation. Prototype."}
 };
 const PT = {}; document.querySelectorAll('[data-i18n]').forEach(e => PT[e.dataset.i18n] = e.textContent); document.querySelectorAll('[data-i18n-html]').forEach(e => PT[e.dataset.i18nHtml] = e.innerHTML); T.pt = PT;
 const setLang = l => {
