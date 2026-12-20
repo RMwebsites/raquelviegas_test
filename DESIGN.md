@@ -34,3 +34,8 @@ White canvas, one accent, rounded cards with the single soft shadow, pill segmen
 - **Slogan policy:** only the client's own words from Instagram. Real bio line verbatim: "Dê o primeiro passo… que eu estarei consigo para dar os seguintes." (ES/EN translated).
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — current
+- Instagram @raquel_viegas_psicologa checked: no consistent brand palette (photos only), so the v3 palette stays.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).

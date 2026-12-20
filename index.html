@@ -8,6 +8,45 @@
 <meta property="og:title" content="Raquel Viegas — Psicóloga Clínica">
 <meta property="og:description" content="Dê o primeiro passo. Os seguintes damos juntos.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1502210600188-51a3adffa4aa?auto=format&fit=crop&w=1200&h=630&q=80">
+<!-- SEO (googleopt) -->
+<link rel="canonical" href="https://rmwebsites.github.io/raquelviegas_test/">
+<!-- Protótipo ainda não aprovado pelo cliente: retirar a linha seguinte no lançamento (domínio próprio). -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Raquel Viegas">
+<meta property="og:url" content="https://rmwebsites.github.io/raquelviegas_test/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalBusiness",
+ "name": "Raquel Viegas — Psicóloga Clínica",
+ "knowsAbout": [
+  "Psicologia clínica",
+  "Psicoterapia psicanalítica"
+ ],
+ "telephone": "+351927963916",
+ "email": "raquelviegas.psi@gmail.com",
+ "availableLanguage": [
+  "pt",
+  "es",
+  "en"
+ ],
+ "areaServed": [
+  "Lisboa",
+  "Seixal",
+  "Online"
+ ],
+ "sameAs": [
+  "https://www.instagram.com/raquel_viegas_psicologa/"
+ ],
+ "description": "Psicologia clínica e psicoterapia de orientação psicanalítica em Lisboa, no Seixal e online. Consultas em português, espanhol e inglês.",
+ "url": "https://rmwebsites.github.io/raquelviegas_test/",
+ "image": "https://images.unsplash.com/photo-1502210600188-51a3adffa4aa?auto=format&fit=crop&w=1200&h=630&q=80"
+}
+</script>
+<!-- /SEO -->
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2333709F'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='28' text-anchor='middle' fill='white'%3ERV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,6 +146,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero .bg::before{right:-18vw;bottom:-34vw;width:min(58vw,780px)}.hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:.08em;text-underline-offset:.12em}
 .hero .bg::after{display:none}
 .hero .btn-primary{background:#fff;color:var(--primary)}.hero .btn-primary:hover{background:#EEF0FA}.hero .btn-white{background:var(--primary);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+
+/* ===== perf (60fps): no live backdrop blur on sticky/fixed bars (it repaints every scroll frame); moving layers promoted ===== */
+.nav,.callbar,.caption{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.nav{will-change:transform}
 </style>
 </head>
 <body>
@@ -122,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <main id="top">
 <section class="hero" data-unveil>
-  <div class="bg"><img src="https://images.unsplash.com/photo-1502210600188-51a3adffa4aa?auto=format&fit=crop&w=1900&q=80" alt="Céu ao entardecer, entre o azul e o laranja" fetchpriority="high" data-parallax="8"></div>
+  <div class="bg"><img width="1900" height="2850" src="https://images.unsplash.com/photo-1502210600188-51a3adffa4aa?auto=format&fit=crop&w=1900&q=80" alt="Céu ao entardecer, entre o azul e o laranja" fetchpriority="high" data-parallax="8"></div>
   <div class="in">
     <div>
       <div class="eyebrow tx" data-intro data-i18n="eyebrow">Psicóloga Clínica · Lisboa</div>
@@ -175,7 +218,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="t reveal tx" data-i18n="ab2">Sou membro da Sociedade Portuguesa de Psicologia Clínica e dou consultas em português, espanhol e inglês.</p>
       <p class="cp reveal tx" data-i18n="cp">Cédula profissional da Ordem dos Psicólogos Portugueses n.º [XXXXX]</p>
     </div>
-    <div class="pic reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1506377295352-e3154d43ea9e?auto=format&fit=crop&w=900&q=75" alt="Candeeiro e sofá numa sala clara e tranquila" data-parallax="5"></div>
+    <div class="pic reveal"><img width="900" height="1350" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1506377295352-e3154d43ea9e?auto=format&fit=crop&w=900&q=75" alt="Candeeiro e sofá numa sala clara e tranquila" data-parallax="5"></div>
   </div>
 </section>
 
@@ -199,7 +242,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <a class="callbar tx" href="tel:+351927963916" data-i18n="call">Ligar</a>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="motion.js?v=5"></script>
+<script src="motion.js?v=6"></script>
 <script>
 const T = {
  es:{role:"Psicóloga Clínica",call:"Llamar",eyebrow:"Psicóloga Clínica · Lisboa",h1a:"Dé el primer paso…",h1b:"que yo estaré con usted para dar <em>los siguientes.</em>",sub:"Psicología clínica y psicoterapia de orientación psicoanalítica, en Lisboa, en Seixal y online.",book:"Reservar primera consulta",email:"Enviar email",svcEy:"Psicología clínica",svcH:"Consultas",c1t:"Psicología clínica",c1d:"Consultas para adultos, con escucha atenta y sin juicios.",c2t:"Psicoterapia psicoanalítica",c2d:"Acompañamiento orientado a la comprensión de la historia y del mundo interno de cada persona.",c3t:"Consultas en 3 idiomas",c3d:"Sesiones en portugués, español e inglés.",c4t:"Consultas online",c4d:"Sesiones por videollamada, para quien no puede desplazarse a la consulta.",stEy:"Proceso",stH:"Cómo funciona",s1t:"Contacto",s1d:"Llame o envíe un email para concertar la primera consulta.",s2t:"Primera consulta",s2d:"Un momento para conocer su petición y aclarar dudas.",s3t:"Acompañamiento",s3d:"Definimos juntos el formato y la frecuencia de las sesiones.",abEy:"Sobre mí",quote:"Dé el primer paso. Yo estaré con usted para dar los siguientes.",ab1:"Soy psicóloga clínica, con máster por el ISPA (2009), y psicoterapeuta psicoanalítica en formación.",ab2:"Soy miembro de la Sociedad Portuguesa de Psicología Clínica y doy consultas en portugués, español e inglés.",cp:"Número de colegiada de la Orden de los Psicólogos Portugueses: [XXXXX]",whEy:"Dónde",whH:"Lisboa, Seixal y online.",alsoT:"También en Seixal y online",alsoD:"La dirección de Seixal se indica al reservar.",legal:"Este sitio es informativo y no sustituye una consulta. Prototipo."},
