@@ -43,7 +43,7 @@
     const show = id => {
       tabs.forEach(t => { const on = t.dataset.tab === id; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; });
       panels.forEach(p => { const on = p.dataset.panel === id; p.hidden = !on;
-        if (on && window.gsap && !reduce) gsap.fromTo(p, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: .5, ease: 'power2.out' }); });
+        if (on && window.gsap && !reduce) gsap.fromTo(p, { opacity: 0 }, { opacity: 1, duration: .35, ease: 'power2.out' }); });
       g.dispatchEvent(new CustomEvent('tabchange', { detail: id }));
     };
     tabs.forEach((t, i) => {
@@ -102,20 +102,22 @@
   gsap.config({ force3D: true });
   ScrollTrigger.config({ ignoreMobileResize: true });
   root.classList.add('js');
-  const E = 'power3.out';
+  const E = 'power2.out';
+  // v7: one curve, short travel, shorter times. Text settles, it does not fly in. Each site adds one signature move of its own.
+  window.MOTION = true;
 
   /* Load sequence */
   const tl = gsap.timeline({ defaults: { ease: E }, onStart: done });
   const lines = document.querySelectorAll('[data-intro-lines] .ln > span');
   // y:0 on both ends discards the CSS pre-hide offset, so lines always land fully visible
-  if (lines.length) tl.fromTo(lines, { y: 0, yPercent: 112 }, { y: 0, yPercent: 0, duration: 1.05, stagger: .09 }, .1);
+  if (lines.length) tl.fromTo(lines, { y: 0, yPercent: 112 }, { y: 0, yPercent: 0, duration: .9, stagger: .08, ease: 'power3.out' }, .05);
   document.querySelectorAll('[data-unveil]').forEach(f => {
     tl.fromTo(f, { clipPath: 'inset(100% 0% 0% 0% round var(--unveil-r, 24px))' },
-      { clipPath: 'inset(0% 0% 0% 0% round var(--unveil-r, 24px))', duration: 1.5, ease: 'power4.inOut', clearProps: 'clipPath' }, 0);
-    const img = f.querySelector('img'); if (img) tl.fromTo(img, { scale: 1.16 }, { scale: 1, duration: 1.9 }, 0);
+      { clipPath: 'inset(0% 0% 0% 0% round var(--unveil-r, 24px))', duration: 1.1, ease: 'power3.inOut', clearProps: 'clipPath' }, 0);
+    const img = f.querySelector('img'); if (img) tl.fromTo(img, { scale: 1.05 }, { scale: 1, duration: 1.4 }, 0);
   });
   const intro = document.querySelectorAll('[data-intro]');
-  if (intro.length) tl.fromTo(intro, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: .9, stagger: .08 }, .4);
+  if (intro.length) tl.fromTo(intro, { y: 8, opacity: 0 }, { y: 0, opacity: 1, duration: .6, stagger: .06 }, .35);
   if (!tl.getChildren().length) done();
   // Safety net: whatever happens with frames, the hero is complete after 2.6s
   setTimeout(() => { tl.progress(1); done(); }, 2600);
@@ -126,9 +128,9 @@
   /* Scroll reveals */
   // clearProps hands the element back to CSS when done, so finished reveals stop holding a GPU layer
   gsap.utils.toArray('.reveal').forEach(el => gsap.from(el, {
-    y: 28, opacity: 0, duration: 1, ease: E, clearProps: 'transform', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
+    y: 10, opacity: 0, duration: .45, ease: E, clearProps: 'transform', scrollTrigger: { trigger: el, start: 'top 98%', once: true } }));
   gsap.utils.toArray('[data-stagger]').forEach(g => gsap.from(g.children, {
-    y: 34, opacity: 0, duration: 1, stagger: .09, ease: E, clearProps: 'transform', scrollTrigger: { trigger: g, start: 'top 86%', once: true } }));
+    y: 12, opacity: 0, duration: .6, stagger: .06, ease: E, clearProps: 'transform', scrollTrigger: { trigger: g, start: 'top 98%', once: true } }));
 
   /* Words light up with scroll */
   wordGroups.forEach(({ el, words }) => ScrollTrigger.create({
@@ -142,7 +144,7 @@
 
   /* Parallax */
   gsap.utils.toArray('[data-parallax]').forEach(el => {
-    const amt = parseFloat(el.dataset.parallax) || 6;
+    const amt = Math.min(parseFloat(el.dataset.parallax) || 4, 4);
     el.style.willChange = 'transform';
     // scrub .4: the drift eases toward the scroll position instead of stepping with every wheel tick
     gsap.fromTo(el, { yPercent: -amt / 2 }, { yPercent: amt / 2, ease: 'none',

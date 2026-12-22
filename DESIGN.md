@@ -39,3 +39,6 @@ White canvas, one accent, rounded cards with the single soft shadow, pill segmen
 - Instagram @raquel_viegas_psicologa checked: no consistent brand palette (photos only), so the v3 palette stays.
 - **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
 - **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
+
+## v5 (22 dez 2026)
+Current design. Ultramarine and one orange (#F05A1C), Gloock and Figtree. The sun rises once over the slogan and rests on the last of three steps. "Olá / Hola / Hello" are real buttons that switch the site between PT, ES and EN, like the switch in the bar.
